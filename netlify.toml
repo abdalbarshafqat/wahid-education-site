@@ -3,3 +3,56 @@
 [build]
   publish = "."
   command = ""
+
+# The site is now a single page. Old page links land on the home page
+# (302, so a page can be brought back later without a cached redirect).
+
+[[redirects]]
+  from = "/tutoring"
+  to = "/"
+  status = 302
+
+[[redirects]]
+  from = "/tutoring.html"
+  to = "/"
+  status = 302
+
+[[redirects]]
+  from = "/programs"
+  to = "/"
+  status = 302
+
+[[redirects]]
+  from = "/programs.html"
+  to = "/"
+  status = 302
+
+[[redirects]]
+  from = "/books"
+  to = "/"
+  status = 302
+
+[[redirects]]
+  from = "/books.html"
+  to = "/"
+  status = 302
+
+[[redirects]]
+  from = "/about"
+  to = "/"
+  status = 302
+
+[[redirects]]
+  from = "/about.html"
+  to = "/"
+  status = 302
+
+[[redirects]]
+  from = "/thanks"
+  to = "/"
+  status = 302
+
+[[redirects]]
+  from = "/thanks.html"
+  to = "/"
+  status = 302
